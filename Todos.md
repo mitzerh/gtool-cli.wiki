@@ -2,6 +2,8 @@ Migrate:
 
 - `repo`
 - `pull`
+- `batchcp`
+
 
 Add:
 
